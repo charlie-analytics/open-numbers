@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+# prices are fetched by the scripts and never stored in the project
+data/*
+!data/README.md
+# kept back for now
+paper/
+tests/test_paper.py
+scripts/fetch_weekend.py

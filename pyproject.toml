@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-numbers"
+version = "0.1.0"
+description = "The methods behind three pages of charliequantlab.com: honest forecasts, weekend prices of tokenized shares, and loans judged only on their last day."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Charlie Analytics"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "tzdata; platform_system == 'Windows'"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["open_numbers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,5 @@
+numpy>=1.21
+# paper
+matplotlib>=3.5
+# tests
+pytest>=7
